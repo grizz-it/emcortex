@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use EmCortex, please cite it as below."
+title: "EmCortex: an Emergent Cortex Model"
+type: software
+authors:
+  - family-names: Frankruijter
+    given-names: Marcel
+    affiliation: Grizz-IT
+license: Apache-2.0
+repository-code: "https://github.com/grizz-it/emcortex"
+date-released: 2026-12-24
+keywords:
+  - sparse language models
+  - conditional computation
+  - mixture of experts
+  - CPU inference
