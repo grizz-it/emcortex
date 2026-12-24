@@ -2,7 +2,7 @@
 
 **Learned per-token routing over feed-forward clusters, with a dense teacher, for language models that run on a household CPU**
 
-Marcel Frankruijter. Technical note, first version 2026-12-24 (DRAFT, not yet public). Licence: Apache-2.0.
+Grizz-IT. Technical note, first version 2026-12-24 (DRAFT, not yet public). Licence: Apache-2.0.
 
 This note records the ideas and the first measurements with a date. A full paper with code, weights trained on shareable data, and baselines will follow. All numbers here are development measurements: one seed unless stated, on our own validation data, and nothing has been externally reproduced yet.
 
@@ -99,4 +99,4 @@ These belong to the same line of work. Each is described here so its origin is o
 
 ## Citation
 
-Marcel Frankruijter. *EmCortex: an Emergent Cortex Model.* Technical note, 2026. https://github.com/mfrankruijter/emcortex
+Grizz-IT. *EmCortex: an Emergent Cortex Model.* Technical note, 2026. https://github.com/grizz-it/emcortex

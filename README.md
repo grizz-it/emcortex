@@ -1,6 +1,6 @@
 # EmCortex: Emergent Cortex Model
 
-Author: Marcel Frankruijter
+Author: Grizz-IT
 
 EmCortex is a language-model architecture in which every token runs through only a small, learned part of one network. Clusters of feed-forward neurons are opened per token by a small gate, so paths through the network form during training, the way regions form in a cortex. The model computes only the clusters that are open, which makes it fast on an ordinary CPU.
 
