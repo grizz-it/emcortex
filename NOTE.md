@@ -2,13 +2,13 @@
 
 *Learned per-token routing over feed-forward clusters, trained against a dense teacher, for language models that run on a household CPU*
 
-**Marcel Frankruijter** (Grizz-IT), technical note, 24 December 2026. Licence: Apache-2.0.
+**Marcel Frankruijter** (Grizz-IT), technical note, version 0.2, 24 December 2026 (v0.1 the same day). Licence: Apache-2.0.
 
 I am writing this note to put the idea and the first measurements on record with a date. A full paper will follow, with code, baselines, and weights trained only on data that can be shared. All numbers below are development measurements: one seed unless I say otherwise, on my own validation data, and not yet reproduced by anyone else.
 
 ## 1. The idea
 
-I started from a simple picture (15 December 2026). A brain does not run every neuron for every thought. Only a small part lights up, and which part lights up is learned, not designed. I wanted a language model that works the same way: one network, with no separate specialist modules and no fixed set of experts, that finds its own paths during training and only computes the parts on the path.
+I started from a simple picture. The idea goes back to the start of my project in March 2026: its first commit (11 March 2026) already contained neurons with a stress level that damps their firing when they are overloaded. In December 2026 I worked it out into EmCortex (first written down on 15 December). A brain does not run every neuron for every thought. Only a small part lights up, and which part lights up is learned, not designed. I wanted a language model that works the same way: one network, with no separate specialist modules and no fixed set of experts, that finds its own paths during training and only computes the parts on the path.
 
 EmCortex does this inside an ordinary decoder-only transformer. The feed-forward layer of every block is cut into K contiguous blocks of neurons, which I call clusters (K = 128 per layer in the models here). In front of each feed-forward layer sits a small low-rank gate. It reads the token's hidden state and gives one logit per cluster. In the forward pass a cluster is open when its logit is above zero, and closed clusters contribute nothing. In the backward pass the gradient flows through the sigmoid of the logit (a straight-through estimator), so the gate can learn.
 
