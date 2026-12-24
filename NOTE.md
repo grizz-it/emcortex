@@ -81,4 +81,4 @@ The research code lives in a private project for now. A cleaned-up, standalone v
 
 ## Citation
 
-Marcel Frankruijter. *EmCortex: an Emergent Cortex Model.* Technical note, Grizz-IT, 2026. https://github.com/grizz-it/emcortex
+Marcel Frankruijter. *EmCortex: an Emergent Cortex Model.* Technical note, Grizz-IT, 2026. doi:10.5281/zenodo.25602937. https://github.com/grizz-it/emcortex
